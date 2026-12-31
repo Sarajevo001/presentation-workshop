@@ -4,7 +4,7 @@
 
 ## 制作ガイドライン
 
-- [プレゼン工房 制作ガイドライン v1.12](guidelines/presentation_workshop_guidelines.md)
+- [プレゼン工房 制作ガイドライン v1.13](guidelines/presentation_workshop_guidelines.md)
 - [実演・演習用HTML教材 技術標準 v1.0](guidelines/interactive_html_materials.md)
 - [共通実行環境の検証済み参照実装](references/interactive-html/reference-implementation.md)
 - 基本原則：**作り方を固定するのではなく、作り方を選択するための判断基準を固定する。**
@@ -20,7 +20,7 @@
 
 ## 管理方針
 
-- 共通規約の正本はこのリポジトリです。
+- プレゼン工房固有の共通制作規約の正本はこのリポジトリです。分野横断の共通規約は[制作ガイドライン第1節](guidelines/presentation_workshop_guidelines.md#1-目的と基本思想)から採用版の公開正本を参照します。本文は複製しません。
 - 個別作品の実装・公開設定・履歴は、それぞれのリポジトリで管理します。
 - 規約の変更は既存作品へ自動適用されません。必要な場合に対象作品を確認して反映します。
 - ChatGPTプロジェクトに添付した旧版ファイルは、このリポジトリの更新と自動同期されるものではありません。
